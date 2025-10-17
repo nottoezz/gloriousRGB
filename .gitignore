@@ -1,0 +1,79 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packages / metadata
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Build & distribution artifacts
+build/
+dist/
+wheelhouse/
+*.spec
+*.tar.gz
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.pytype/
+.dmypy.json
+.hypothesis/
+
+# Logs & runtime output
+logs/
+*.log
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Icon?
+
+# App bundles / external binaries you might drop in locally
+*.AppImage
+OpenRGB*
+bin/
+*.deb
+*.rpm
+*.snap
+*.zip
+
+# Lockfiles (if you experiment with alternative managers)
+poetry.lock
+Pipfile.lock
+
+# Local config overrides
+config.local.yml
+config.local.yaml
+settings.local.json
