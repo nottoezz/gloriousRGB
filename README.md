@@ -23,7 +23,6 @@ You should be able to run the OpenRGB AppImage manually and see your mouse detec
 ```bash
 # 1. Clone the repo
 git clone https://github.com/nottoezz/gloriousRGB.git
-cd gloriousRGB
 
 # 2. Create a virtual environment and install dependencies
 python3 -m venv .venv
@@ -31,7 +30,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # 3. Run the app
-python -m glorious_oneapp
+python -m gloriousRGB
 ```
 
 When you start the app, it will:
